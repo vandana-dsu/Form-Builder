@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.form-preview-container {
+  padding: 24px;
+  max-width: 800px;
+  width: 100%;
+  margin: auto;
+  background-color: #1e1e1e;
+  border-radius: 16px;
+}
+
+.form-preview-title {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.form-preview-field .MuiOutlinedInput-root fieldset {
+  border-color: #424242;
+}
+.form-preview-field .MuiOutlinedInput-root:hover fieldset {
+  border-color: #90caf9;
+}
+.form-preview-field .MuiOutlinedInput-root.Mui-error fieldset {
+  border-color: red;
+}
+.form-preview-field label {
+  color: #90caf9 !important;
+}
+.form-preview-field input {
+  color: #ffffff !important;
+}
+
+.form-preview-submit {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.myforms-container {
+  padding: 24px;
+  max-width: 800px;
+  width: 100%;
+  margin: auto;
+  background-color: #1e1e1e;
+  border-radius: 16px;
+}
+
+.myforms-title {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.myforms-list-box {
+  width: 100%;
+}
+
+.myforms-list-item {
+  border: 1px solid #424242;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  background-color: #121212;
+  width: 100%;
+  max-width: 800px;
+  margin: auto;
+  padding: 16px;
+  transition: background-color 0.2s;
+}
+
+.myforms-list-item:hover {
+  background-color: rgba(144, 202, 249, 0.1);
+}
+
+.myforms-list-item-details {
+  border: 1px solid #424242;
+  border-radius: 4px;
+  background-color: #1e1e1e;
+  width: 100%;
+  max-width: 800px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.myforms-no-forms {
+  padding: 24px;
+  text-align: center;
+  max-width: 800px;
+  width: 100%;
+  margin: auto;
+  color: #ffffff;
+}
+
+

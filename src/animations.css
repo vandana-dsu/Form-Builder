@@ -1,0 +1,83 @@
+@keyframes geometricAnimation {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.geometric-shape {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  animation: geometricAnimation 5s linear infinite;
+}
+
+.geometric-shape:nth-child(2) {
+  width: 70px;
+  height: 70px;
+  left: 200px;
+  animation-delay: 2s;
+}
+
+.geometric-shape:nth-child(3) {
+  width: 70px;
+  height: 70px;
+  left: 1200px;
+  animation-delay: 1.5s;
+}
+
+.geometric-shape:nth-child(4) {
+  width: 50px;
+  height: 50px;
+  right: 80px;
+  animation-delay: 1s;
+}
+
+.geometric-shape:nth-child(5) {
+  width: 50px;
+  height: 50px;
+  left: 100px;
+  bottom: 40px;
+  animation-delay: 1.2s;
+}
+.geometric-shape:nth-child(6) {
+  width: 70px;
+  height: 70px;
+  left: 300px;
+  bottom: 80px;
+  animation-delay: 1.4s;
+}
+.geometric-shape:nth-child(7) {
+  width: 50px;
+  height: 50px;
+  right: 200px;
+  bottom: 120px;
+  animation-delay: 1.6s;
+}
+.geometric-shape:nth-child(8) {
+  width: 60px;
+  height: 60px;
+  left: 600px;
+  bottom: 60px;
+  animation-delay: 1.8s;
+}
+.geometric-shape:nth-child(9) {
+  width: 40px;
+  height: 40px;
+  right: 400px;
+  bottom: 100px;
+  animation-delay: 2s;
+}
+.geometric-shape:nth-child(10) {
+  width: 60px;
+  height: 60px;
+  right: 600px;
+  bottom: 60px;
+  animation-delay: 1.8s;
+}
